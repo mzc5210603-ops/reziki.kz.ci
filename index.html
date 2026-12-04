@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIPHERVAULT · 加密工坊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230a1410'/><text x='16' y='23' font-size='18' text-anchor='middle' fill='%2339ff98' font-family='monospace'>@</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="vault">
+  <div class="scan"></div>
+  <header><span>&gt;_</span> CIPHERVAULT <small>ENCRYPTION TERMINAL</small></header>
+  <div class="panel">
+    <div class="tabs"><button class="on" data-m="caesar">凯撒</button><button data-m="base64">Base64</button><button data-m="xor">XOR</button><button data-m="rot13">ROT13</button></div>
+    <div class="param" id="param"><label>位移量 <b id="shiftV">3</b></label><input type="range" id="shift" min="1" max="25" value="3"></div>
+    <textarea id="input" spellcheck="false" placeholder="输入明文或密文…">Hello Cipher Vault</textarea>
+    <div class="ops"><button id="enc" class="primary">加密 →</button><button id="dec">← 解密</button><button id="swap">⇅</button><button id="copy">复制</button></div>
+    <textarea id="output" spellcheck="false" readonly placeholder="结果…"></textarea>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
